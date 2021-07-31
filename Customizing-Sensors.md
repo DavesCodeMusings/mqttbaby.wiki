@@ -107,6 +107,8 @@ publishDHT();
 
 Adding the `if (HAVE_DHT)` allows controlling the function call by setting a macro. In this case it's `#define HAVE_DHT true` at the top of the sketch. Don't have a DHT sensor connected? Set it to false and the function call will be skipped. Or, if you'll never be attaching a DHT sensor to your 8266, you can just remove the function definition entirely. The reason for including it in the base code is to serve as an example as much as anything.
 
+There are also other `#define` statements that set parameters for the sensor, such as the data pin it's attached to and the particular model of DHT.
+
 ## Writing Your Own
 
 Using the example code for your sensor and the `publishDHT()` function included in MQTT Baby, you should be able to write a function to take data from almost any sensor and publish it to MQTT.
