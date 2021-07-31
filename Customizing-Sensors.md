@@ -74,7 +74,7 @@ In the example above, the system is configured with a Device ID of 8266dev. Any 
 
 ```
 Message 0 received on 8266dev/temperature at 12:37 PM:
-75.3
+75.38
 ```
 
 It's relatively easy to take an example sketch for a sensor and adapt it to a function for MQTT Baby. The only real challenge is converting the data to a string for MQTT.
