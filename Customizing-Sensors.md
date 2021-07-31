@@ -113,3 +113,13 @@ There are also other `#define` statements that set parameters for the sensor, su
 
 Using the example code for your sensor and the `publishDHT()` function included in MQTT Baby, you should be able to write a function to take data from almost any sensor and publish it to MQTT.
 
+Here's a checklist of tasks:
+
+1. Install any necessary libraries with the Arduino IDE Library Manager.
+2. Test the new sensor with an example sketch provided with the library.
+3. Use the example sketch as a reference while you create a function to read the sensor and send output to MQTT Baby's `publish()` function.
+4. Add the necessary `#include` definitions to the sketch.
+5. Add any `#define` statements needed to configure the sensor library function call.
+6. Add a `#define HAVE_SENSOR true` and a corresponding `if (HAVE_SENSOR) publishSensor();` line in the main loop.
+7. Monitor serial debug output and listen to the sensor's topic with an MQTT listener.
+
