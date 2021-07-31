@@ -60,4 +60,6 @@ Most of the parameter names make the self-explanatory. WiFi SSID and WiFi passwo
 
 ## Other Considerations
 
-Keep in mind that all of configuration parameters are displayed and stored in clear text. This is usually not a problem when you can guaranty the physical security of the device, but it is something to be aware of.
+Do not use the backspace key with terminal emulators like PuTTY. If you make a mistake, press enter and then select the parameter to edit it again. Otherwise, you will end up with the mistake and the backspace character as part of the input. For example, what may look like `MyPassword` is actually stored as `MyO^HPassword` if you happened to miss the `P` key and hit `O` instead, and then press `backspace` to try and fix it. It will look fine when the terminal emulator displays it, making the typo hard to catch.
+
+Also keep in mind that all of configuration parameters are displayed and stored in clear text. This is usually not a problem when you can guaranty the physical security of the device, but it is something to be aware of.
