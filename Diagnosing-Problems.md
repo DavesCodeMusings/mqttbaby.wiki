@@ -18,6 +18,7 @@ A normal start-up sequence looks like this:
 Attaching a USB cable between the 8266 and a PC will result in the display of informational and debugging messages. Normal start-up and running looks like the example below.
 
 ```
+Press any key to enter setup...........
 Connecting to WiFi network myssid.......OK
 Obtained IP address: 192.168.0.42
 Connecting to MQTT server at 192.168.0.69
@@ -27,3 +28,16 @@ Publishing to mqttbaby/system: Ping.
 ```
 
 Normally, there will be a repetition of the Connecting to MQTT and Publishing messages. If there are any problems, there will be error messages on the serial console.
+
+Here's an example of normal data collection from a DHT temperature and humidity sensor:
+
+```
+Press any key to enter setup...........
+Reading DHT sensor data.
+Connecting to WiFi network labnet.......OK
+Obtained IP address: 192.168.0.48
+Connecting to MQTT server at 192.168.0.69
+Publishing to 8266dev/temperature: 76.82
+Publishing to 8266dev/humidity: 55.90
+Publishing to 8266dev/heatindex: 76.83
+``` 
