@@ -13,10 +13,10 @@ Device Setup
 (1) Device ID:        mqttbaby
 (2) WiFi SSID:        ssidname
 (3) WiFi password:    cleartextpassword
-(4) MQTT IP Address:  192.168.1.19
-(5) MQTT IP port:     1883
-(6) MQTT IP user:     mqtt
-(7) MQTT IP password: cleartextpassword
+(4) MQTT IP address:  192.168.1.19
+(5) MQTT port:        1883
+(6) MQTT user:        mqtt
+(7) MQTT password:    cleartextpassword
 (0) Save and exit.
 Parameter?
 ```
@@ -36,10 +36,10 @@ Pressing enter will return you to the menu where the new value will be displayed
 (1) Device ID:        mqttbaby
 (2) WiFi SSID:        ssidname
 (3) WiFi password:    MySuperSecretPassword
-(4) MQTT IP Address:  192.168.1.19
-(5) MQTT IP port:     1883
-(6) MQTT IP user:     mqtt
-(7) MQTT IP password: cleartextpassword
+(4) MQTT IP address:  192.168.1.19
+(5) MQTT port:        1883
+(6) MQTT user:        mqtt
+(7) MQTT password:    cleartextpassword
 (0) Save and exit.
 Parameter?
 ```
