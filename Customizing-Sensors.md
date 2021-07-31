@@ -97,12 +97,12 @@ if (MQTT_PING) publishPing();
 if (HAVE_DHT) publishDHT();
 ```
 
-It could be like this, without the if:
+It could work just as well without the if:
 
 ```
 // Take readings from any attached sensors and publish data.
-if (MQTT_PING) publishPing();
-if (HAVE_DHT) publishDHT();
+publishPing();
+publishDHT();
 ```
 
 Adding the `if (HAVE_DHT)` allows controlling the function call by setting a macro. In this case it's `#define HAVE_DHT true` at the top of the sketch. Don't have a DHT sensor connected? Set it to false and the function call will be skipped. Or, if you'll never be attaching a DHT sensor to your 8266, you can just remove the function definition entirely. The reason for including it in the base code is to serve as an example as much as anything.
