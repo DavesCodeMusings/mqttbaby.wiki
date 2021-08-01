@@ -10,14 +10,14 @@ It looks like this on a serial console:
 Press any key to enter setup....
 
 Device Setup
-(1) Device ID:        mqttbaby
-(2) WiFi SSID:        ssidname
-(3) WiFi password:    cleartextpassword
-(4) MQTT IP address:  192.168.1.19
-(5) MQTT port:        1883
-(6) MQTT user:        mqtt
-(7) MQTT password:    cleartextpassword
-(8) Update interval:  300
+(1) Device ID:                  mqttbaby
+(2) WiFi SSID:                  ssidname
+(3) WiFi password:              cleartextpassword
+(4) MQTT IP address:            192.168.1.19
+(5) MQTT port:                  1883
+(6) MQTT user:                  mqtt
+(7) MQTT password:              cleartextpassword
+(8) Update interval (minutes):  1
 (0) Save and exit.
 Parameter?
 ```
@@ -34,14 +34,14 @@ New value: MySuperSecretPassword
 Pressing enter will return you to the menu where the new value will be displayed.
 
 ```
-(1) Device ID:        mqttbaby
-(2) WiFi SSID:        ssidname
-(3) WiFi password:    MySuperSecretPassword
-(4) MQTT IP address:  192.168.1.19
-(5) MQTT port:        1883
-(6) MQTT user:        mqtt
-(7) MQTT password:    cleartextpassword
-(8) Update interval:  300
+(1) Device ID:                  mqttbaby
+(2) WiFi SSID:                  ssidname
+(3) WiFi password:              MySuperSecretPassword
+(4) MQTT IP address:            192.168.1.19
+(5) MQTT port:                  1883
+(6) MQTT user:                  mqtt
+(7) MQTT password:              cleartextpassword
+(8) Update interval (minutes):  1
 (0) Save and exit.
 Parameter?
 ```
