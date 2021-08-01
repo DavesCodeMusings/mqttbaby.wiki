@@ -52,7 +52,7 @@ When you are happy with the configuration, press 0 to save it. The device will c
 
 Most of the parameter names make the self-explanatory. WiFi SSID and WiFi password obviously the name of your network's WiFi connection and the passphrase used to authenticate. But some of the others are less common and deserve some detail.
 
-**Device ID** is the name given to the 8266. It's similar to a hostname and should be unique for your network. It is used as the start of any MQTT topics. For example, if you configure a Device ID of mqttbaby and a DHT22 temperature sensor, you will see topics of `mqttbaby/temperature`, `mqttbaby/humidity`, and `mqttbaby/heatindex` being sent to your MQTT server.
+**Device ID** is the name given to the 8266. It's similar to a hostname and should be unique for your network. It is used as the start of any MQTT topics. For example, if you configure a Device ID of mqttbaby and a DHT22 temperature sensor, you will see topics of `mqttbaby/temperature/fahrenheit`, `mqttbaby/humidity/percent`, and `mqttbaby/heatindex/farenheit` being sent to your MQTT server.
 
 **MQTT IP** address is just that, the IP address of your MQTT server. You must use an IP address, not a hostname. There are no DNS lookup capabilities to translate the hostname into an IP.
 
