@@ -7,7 +7,7 @@ Uploading the MQTT Baby sketch in its default configuration will give you a syst
 It looks like this:
 ```
 Press any key to enter setup...........
-Connecting to WiFi network portland.............OK
+Connecting to WiFi network myssid.............OK
 Obtained IP address: 192.168.0.42
 Connecting to MQTT server at 192.168.0.69
 Publishing to mqttbaby/system: Ping.
