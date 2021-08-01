@@ -115,11 +115,9 @@ Adding the `if (HAVE_DHT)` allows controlling the function call by setting a mac
 
 There are also other `#define` statements that set parameters for the sensor, such as the data pin it's attached to and the particular model of DHT.
 
-## Writing Your Own
+## A short summary
 
-Using the example code for your sensor and the `publishDHT()` function included in MQTT Baby, you should be able to write a function to take data from almost any sensor and publish it to MQTT.
-
-Here's a checklist of tasks:
+Here's a checklist of tasks you can use when adding sensors to MQTT Baby.
 
 1. Install any necessary libraries with the Arduino IDE Library Manager.
 2. Test the new sensor with an example sketch provided with the library.
