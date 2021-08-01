@@ -17,6 +17,7 @@ Device Setup
 (5) MQTT port:        1883
 (6) MQTT user:        mqtt
 (7) MQTT password:    cleartextpassword
+(8) Update interval:  300
 (0) Save and exit.
 Parameter?
 ```
@@ -28,7 +29,7 @@ Parameter? 3
 New value: MySuperSecretPassword
 ```
 
-> When using a terminal emulator like PuTTY instead of the Arduino Serial Monitor, you won't see the characters being typed unless you set Local Echo to Always On.
+> When using a terminal emulator like PuTTY instead of the Arduino Serial Monitor, you won't see the characters being typed unless you set Local Echo to Force On.
 
 Pressing enter will return you to the menu where the new value will be displayed.
 
@@ -40,6 +41,7 @@ Pressing enter will return you to the menu where the new value will be displayed
 (5) MQTT port:        1883
 (6) MQTT user:        mqtt
 (7) MQTT password:    cleartextpassword
+(8) Update interval:  300
 (0) Save and exit.
 Parameter?
 ```
@@ -57,6 +59,8 @@ Most of the parameter names make the self-explanatory. WiFi SSID and WiFi passwo
 **MQTT port** is usually safe to leave at the default of 1883, unless your server uses a different port number.
 
 **MQTT user** and **MQTT password** are the credentials used to log into your MQTT server.
+
+**Update interval** is the number of seconds to wait between sensor updates. The default is 300 seconds (5 minutes.) DHT sensors require 2 seconds to read data. If you're using a DHT sensor, you'll need to factor this in if timing is critical.
 
 ## Other Considerations
 
