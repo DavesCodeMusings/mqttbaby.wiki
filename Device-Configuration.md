@@ -20,7 +20,7 @@ The BMP280 requirements are:
 
 The functions to query these sensors and publish the readings to MQTT are already included as `publishDHT()` and `publishBMP()`. If you're adding a custom sensor, you'll need to write your own function. Details can be found under the wiki topic of [Customizing Sensors](https://github.com/DavesCodeMusings/mqttbaby/wiki/Customizing-Sensors#writing-your-own)
 
-### Deep Sleep
+## Deep Sleep
 
 The ESP8266 is capable of deep sleep during the time it is not updating sensors. Enabling deep sleep requires minor hardware and software configuration to get it working:
 1. Connect a jumper wire between the WAKE pin and the RST (reset) pin. Most boards will label these as D0 for WAKE and RST for reset, but double check your pin diagram.
