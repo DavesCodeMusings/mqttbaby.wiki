@@ -17,6 +17,12 @@ Publishing to mqttbaby/system: Ping.
 
 It's not very exciting.
 
+## Using built-in sensors
+
+The MQTT Baby sketch can be configured for a DHT22 (or DHT11) temperature / humidity sensor and a BMP280 barometric pressure and temperature sensor with a few simple hardware connections and changing some #define statements. See the [Device Configuration page](https://github.com/DavesCodeMusings/mqttbaby/wiki/Device-Configuration#hardware-configuration) for more on using these sensors.
+
+You may also add your own sensors. What follows is a detailed description of how the DHT sensor code was added. Using this example and the mqttbaby.ino sketch, you should be able to add code for any sensor that is supported on the ESP8266 hardware.
+
 ## Adding a DHT temperature and humidity sensor
 
 The goal of MQTT Baby is to provide a framework for gathering sensor data a publishing it to MQTT topics. The commonly used DHT22 is supported with a built-in function called `publishDHT()`.
