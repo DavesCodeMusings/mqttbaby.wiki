@@ -2,7 +2,7 @@ This guide will help you get started customizing MQTT Baby with various sensors.
 
 ## Starting with a ping
 
-Uploading the MQTT Baby sketch in its default configuration will give you a system that connects to an MQTT server on your WiFi network and publishes a ping every two minutes.
+Uploading the MQTT Baby sketch in its default configuration will give you a system that connects to an MQTT server on your WiFi network and publishes a ping every five minutes.
 
 It looks like this:
 ```
